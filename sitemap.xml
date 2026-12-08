@@ -42,4 +42,67 @@
       <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/about/" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/ueber-mich/" />
   </url>
+  <url>
+    <loc>https://nexlund.tech/impressum/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/impressum/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/aviso-legal/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/imprint/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/impressum/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/es/aviso-legal/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/impressum/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/aviso-legal/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/imprint/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/impressum/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/en/imprint/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/impressum/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/aviso-legal/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/imprint/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/impressum/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/datenschutz/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/datenschutz/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/privacidad/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/privacy/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/datenschutz/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/es/privacidad/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/datenschutz/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/privacidad/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/privacy/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/datenschutz/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/en/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/datenschutz/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/privacidad/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/privacy/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/datenschutz/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/cookies/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/cookies/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/cookies/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/cookies/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/cookies/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/es/cookies/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/cookies/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/cookies/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/cookies/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/cookies/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/en/cookies/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/cookies/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/cookies/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/cookies/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/cookies/" />
+  </url>
 </urlset>

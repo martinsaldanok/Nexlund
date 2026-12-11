@@ -174,3 +174,79 @@ uno tiene su propia página estática (sin React), en los tres idiomas.
   páginas se generan con `../nexlund-web-tools/build_legal.py` a partir de
   `legal_content.json`: si cambia un texto legal, hay que cambiarlo en el JSON
   y volver a generar.
+
+### Feedback SEO, puntos 1 y 2 (11/12/2026)
+
+Origen: una lista de 20 mejoras SEO que Martin pidió a ChatGPT. Acá se
+implementaron solo las dos primeras; el resto queda para después.
+
+**1. El primer bloque dice qué servicio es.** Antes: «Tecnología hecha simple
+para tu negocio». Ahora el servicio aparece con nombre propio —consultoría de
+procesos y herramientas digitales— y con lo que se hace: revisar cómo trabaja
+el negocio, mejorar la configuración de lo que ya se paga, elegir e implementar
+solo lo que falta.
+
+| | Antes | Ahora |
+| --- | --- | --- |
+| ES título | Tecnología hecha / simple para tu negocio. | Procesos en orden, / herramientas que rinden. |
+| DE título | Technologie, / einfach für Ihr Unternehmen. | Klare Prozesse, / Tools, die sich lohnen. |
+| EN título | Technology made / simple for your business. | Clear processes, / tools that pay off. |
+
+También cambiaron la etiqueta de arriba del título, el párrafo, y el `<title>`
+y la meta description de las tres portadas (también en `og:` y `twitter:`).
+El botón principal («Consulta gratuita») **no** se tocó: es el punto 12.
+El titular es corto a propósito: a 92 px, una frase larga ocupaba cuatro líneas.
+
+**2. Landing para gimnasios**, en tres idiomas:
+
+| URL | Archivo |
+| --- | --- |
+| `https://nexlund.tech/beratung-fitnessstudios/` | `beratung-fitnessstudios/index.html` |
+| `https://nexlund.tech/es/consultoria-gimnasios/` | `es/consultoria-gimnasios/index.html` |
+| `https://nexlund.tech/en/gym-consulting/` | `en/gym-consulting/index.html` |
+
+Estática, sin React, como las de bio y las legales. Secciones: lo que vemos
+en los gimnasios (cuatro problemas), qué revisamos (las mismas cuatro áreas
+que la promoción de FitLink), cómo trabajamos (charla → diagnóstico → ajustes
+e implementación → capacitación, con la aclaración de que cada etapa se
+presupuesta antes de empezar), la promoción de diciembre, por qué Nexlund,
+preguntas frecuentes y llamada a Calendly. Lleva canonical, los tres
+`hreflang`, y datos estructurados `WebPage` + `BreadcrumbList` + `Service` +
+`FAQPage`.
+
+- **Los textos viven en `../nexlund-web-tools/build_gimnasios.py`** (dict
+  `COPY`). Para cambiar una frase: cambiarla ahí y correr
+  `python3 build_gimnasios.py ../nexlund-web`. No editar el HTML a mano.
+- **La caja de la promoción de FitLink** enlaza a
+  `fitlinkglobal.com/es/nexlund-diagnostico` y `/de/nexlund-diagnose`. La
+  versión en inglés no la tiene, porque FitLink no tiene esa página en inglés.
+  Se oculta sola desde el 01/01/2027 (`data-until`), pero en enero conviene
+  poner `"promo": None` en `COPY` y regenerar, para que tampoco quede en el
+  HTML que lee Google.
+- **Los cuatro problemas de «Lo que vemos» son una primera versión** armada con
+  lo que cubre la promoción. Conviene reemplazarlos por lo que Martin
+  realmente encontró en las sesiones: es lo que vuelve única a la página.
+
+**Cómo se llega a la landing** (sin tocar el menú, que es el punto 3):
+
+- La tarjeta 04 «Fitness & Wellness» de la portada tiene un enlace
+  «Consultoría para gimnasios / Beratung für Fitnessstudios / Consulting for gyms».
+- El enlace «Fitness & Wellness» del pie, que antes iba a `#services`, ahora va
+  a la landing, en las 15 páginas que ya existían y en las 3 nuevas.
+- `sitemap.xml` tiene ahora 18 URLs.
+
+**Archivos modificados:** `assets/site.js` (textos del primer bloque, claves
+`gymHref` y `gymLink` en los tres diccionarios, el enlace de la tarjeta 04 y
+el del pie), `assets/site.css` (`.service-link`), las 15 páginas existentes
+(pie y versión), `sitemap.xml`. Los cambios de `site.js`, `site.css` y las 15
+páginas los hace `../nexlund-web-tools/patch_hero_gimnasios.py`, que se corta
+sin escribir nada si alguna ancla no aparece exactamente una vez.
+
+- Todas las páginas piden ahora **`?v=8`**. `build_legal.py` también quedó en
+  8, para que regenerar las legales no vuelva a 7.
+- Sigue sin haber ninguna petición a terceros (comprobado en el navegador).
+- Copia del sitio tal como estaba antes de este cambio:
+  `../nexlund-web-backups/2026-12-11-antes-landing-gimnasios/`.
+- Ojo: las páginas de bio ya no tienen su generador (`build_about_v2.py` y
+  `copy_v2.py` no están en esta Mac). El cambio de su pie se hizo directo en el
+  HTML con el script de parche.

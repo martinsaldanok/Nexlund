@@ -22,6 +22,27 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/" />
   </url>
   <url>
+    <loc>https://nexlund.tech/beratung-fitnessstudios/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/beratung-fitnessstudios/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/consultoria-gimnasios/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/gym-consulting/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/beratung-fitnessstudios/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/es/consultoria-gimnasios/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/beratung-fitnessstudios/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/consultoria-gimnasios/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/gym-consulting/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/beratung-fitnessstudios/" />
+  </url>
+  <url>
+    <loc>https://nexlund.tech/en/gym-consulting/</loc>
+      <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/beratung-fitnessstudios/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/consultoria-gimnasios/" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://nexlund.tech/en/gym-consulting/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://nexlund.tech/beratung-fitnessstudios/" />
+  </url>
+  <url>
     <loc>https://nexlund.tech/ueber-mich/</loc>
       <xhtml:link rel="alternate" hreflang="de" href="https://nexlund.tech/ueber-mich/" />
       <xhtml:link rel="alternate" hreflang="es" href="https://nexlund.tech/es/sobre-mi/" />

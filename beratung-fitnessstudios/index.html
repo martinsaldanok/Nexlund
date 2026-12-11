@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digitalisierung für Fitnessstudios: Prozesse &amp; Software | Nexlund</title>
+    <meta name="description" content="Wir ordnen die Abläufe Ihres Fitnessstudios und holen mehr aus der Software, die Sie schon bezahlen: Mitglieder, Buchungen, Zutritt, Zahlungen, Kommunikation. Kostenloses Erstgespräch." />
+    <link rel="canonical" href="https://nexlund.tech/beratung-fitnessstudios/" />
+    <link rel="alternate" hreflang="de" href="https://nexlund.tech/beratung-fitnessstudios/" />
+    <link rel="alternate" hreflang="es" href="https://nexlund.tech/es/consultoria-gimnasios/" />
+    <link rel="alternate" hreflang="en" href="https://nexlund.tech/en/gym-consulting/" />
+    <link rel="alternate" hreflang="x-default" href="https://nexlund.tech/beratung-fitnessstudios/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nexlund Solutions" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:url" content="https://nexlund.tech/beratung-fitnessstudios/" />
+    <meta property="og:title" content="Digitalisierung für Fitnessstudios: Prozesse &amp; Software | Nexlund" />
+    <meta property="og:description" content="Wir ordnen die Abläufe Ihres Fitnessstudios und holen mehr aus der Software, die Sie schon bezahlen: Mitglieder, Buchungen, Zutritt, Zahlungen, Kommunikation. Kostenloses Erstgespräch." />
+    <meta property="og:image" content="https://nexlund.tech/Images/Logo%20Nexlund.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#000517" />
+    <link rel="icon" href="/Images/Logo%20Nexlund.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/Images/Logo%20Nexlund.png" />
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=8" />
+    <style>
+    .gym-hero{max-width:1440px;margin:0 auto;padding:188px 56px 40px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:72px}
+    .gym-hero h1{letter-spacing:-.035em;margin:18px 0 22px;font-size:clamp(36px,4.4vw,60px);line-height:1.05}
+    .gym-hero .lead{color:var(--muted);max-width:640px;margin:0 0 34px;font-size:17.5px;line-height:1.72}
+    .gym-actions{flex-wrap:wrap;gap:14px;display:flex}
+    .gym-card{border:1px solid var(--line);background:radial-gradient(circle at 50% -20%,#00b1e733,#0000 60%),linear-gradient(150deg,#000e34,#00061c);border-radius:28px;flex-direction:column;gap:10px;padding:34px 28px;display:flex}
+    .gym-card span{color:var(--muted);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.5}
+    .gym-card span:before{content:"✓";color:var(--cyan);margin-right:10px}
+    .card-grid{grid-template-columns:repeat(2,1fr);gap:24px;display:grid}
+    .card-grid.three{grid-template-columns:repeat(3,1fr)}
+    .info-card{border:1px solid var(--line);background:linear-gradient(160deg,#ffffff08,#ffffff02);border-radius:20px;padding:32px 28px}
+    .info-card h3{margin:0 0 12px;font-size:19px;font-weight:600;line-height:1.35}
+    .info-card p{color:var(--muted);margin:0;font-size:15.5px;line-height:1.72}
+    .info-card .num{color:var(--cyan);margin-bottom:14px;font-size:13px;font-weight:600;letter-spacing:.08em;display:block}
+    .section-head>p{max-width:760px}
+    .steps-note{color:var(--muted-soft);margin:28px 0 0;font-size:14.5px}
+    .promo{border:1px solid #00b1e773;background:linear-gradient(140deg,#00b1e71f,#00b1e705);border-radius:22px;max-width:1328px;margin:0 auto 10px;padding:34px 36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+    .promo b{color:var(--cyan);text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+    .promo h2{margin:8px 0 8px;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;line-height:1.2}
+    .promo p{color:var(--muted);margin:0;font-size:15.5px;line-height:1.65;max-width:720px}
+    .promo .text-link{margin-top:0}
+    .faq{max-width:860px}
+    .faq details{border-bottom:1px solid var(--line-soft);padding:20px 0}
+    .faq summary{cursor:pointer;font-size:17.5px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary:after{content:"+";color:var(--cyan);font-weight:400;font-size:22px;line-height:1}
+    .faq details[open] summary:after{content:"–"}
+    .faq details p{color:var(--muted);margin:12px 0 0;font-size:16px;line-height:1.75}
+    .about-back{justify-content:center;margin:0 auto 10px;display:flex}
+    .section+.section{padding-top:0}
+    @media (max-width:1040px){.gym-hero{grid-template-columns:1fr;gap:40px;padding:150px 28px 20px}.card-grid,.card-grid.three{grid-template-columns:1fr}}
+    @media (max-width:860px){.gym-hero{padding-inline:22px}.gym-hero .lead{font-size:16.5px}.promo{margin-inline:20px;padding:28px 24px}}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://nexlund.tech/beratung-fitnessstudios/", "url": "https://nexlund.tech/beratung-fitnessstudios/", "name": "Digitalisierung für Fitnessstudios: Prozesse & Software | Nexlund", "description": "Wir ordnen die Abläufe Ihres Fitnessstudios und holen mehr aus der Software, die Sie schon bezahlen: Mitglieder, Buchungen, Zutritt, Zahlungen, Kommunikation. Kostenloses Erstgespräch.", "inLanguage": "de", "isPartOf": {"@id": "https://nexlund.tech/#website"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://nexlund.tech/"}, {"@type": "ListItem", "position": 2, "name": "Beratung für Fitnessstudios", "item": "https://nexlund.tech/beratung-fitnessstudios/"}]}}, {"@type": "Service", "name": "Beratung für Fitnessstudios", "description": "Wir ordnen die Abläufe Ihres Fitnessstudios und holen mehr aus der Software, die Sie schon bezahlen: Mitglieder, Buchungen, Zutritt, Zahlungen, Kommunikation. Kostenloses Erstgespräch.", "url": "https://nexlund.tech/beratung-fitnessstudios/", "serviceType": "Beratung für Fitnessstudios", "provider": {"@type": "Organization", "@id": "https://nexlund.tech/#organization", "name": "Nexlund Solutions", "url": "https://nexlund.tech/"}, "areaServed": ["DE", "EU"], "availableLanguage": ["de", "es", "en"], "audience": {"@type": "BusinessAudience", "name": "Beratung für Fitnessstudios"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Muss ich meine Software wechseln?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht unbedingt. Zuerst prüfen wir, was Ihre bestehenden Tools leisten: Oft liegt das Problem in der Einrichtung oder in ungenutzten Funktionen. Fehlt etwas, helfen wir bei einer fundierten Auswahl."}}, {"@type": "Question", "name": "Brauche ich technische Kenntnisse?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Wir sprechen über Ihr Studio und seinen Alltag; das Technische übersetzen wir."}}, {"@type": "Question", "name": "Mit welcher Studiosoftware arbeiten Sie?", "acceptedAnswer": {"@type": "Answer", "text": "Wir sind an keinen Anbieter gebunden. Wir prüfen die Software, die Sie nutzen, und ziehen bei Bedarf einen Spezialisten hinzu."}}, {"@type": "Question", "name": "Was kostet das?", "acceptedAnswer": {"@type": "Answer", "text": "Das 30-minütige Erstgespräch ist kostenlos. Weitere Phasen bieten wir nach Umfang an, immer vor dem Start vereinbart."}}, {"@type": "Question", "name": "Arbeiten Sie nur in Berlin?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Wir arbeiten remote und begleiten Studios in ganz Deutschland und in anderen Ländern."}}]}]}</script>
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <a class="brand" href="/" aria-label="Nexlund home"><img alt="Nexlund Solutions" src="/Images/Logo Nexlund.png"></a>
+        <nav aria-label="Hauptnavigation"><a href="/#services">Leistungen</a><a href="/#how">Wie wir arbeiten</a><a href="/#contact">Kontakt</a><a href="/ueber-mich/">Über uns</a></nav>
+        <div class="header-actions">
+          <div class="language" aria-label="Language selector"><a class="active" href="/beratung-fitnessstudios/" aria-current="page" lang="de" hreflang="de">de</a><a class="" href="/es/consultoria-gimnasios/" lang="es" hreflang="es">es</a><a class="" href="/en/gym-consulting/" lang="en" hreflang="en">en</a></div>
+          <a class="nav-cta" href="/#contact">Termin buchen</a>
+        </div>
+        <button class="menu-button" aria-label="Menü öffnen oder schließen" aria-expanded="false"><i></i><i></i><i></i></button>
+      </header>
+      <div class="mobile-nav"><a href="/#services">Leistungen</a><a href="/#how">Wie wir arbeiten</a><a href="/#contact">Kontakt</a><a href="/ueber-mich/">Über uns</a><div class="language"><a class="active" href="/beratung-fitnessstudios/" aria-current="page" lang="de" hreflang="de">de</a><a class="" href="/es/consultoria-gimnasios/" lang="es" hreflang="es">es</a><a class="" href="/en/gym-consulting/" lang="en" hreflang="en">en</a></div></div>
+
+      <section class="gym-hero">
+        <div>
+          <div class="eyebrow"><span></span>Beratung für Fitnessstudios · Berlin</div>
+          <h1>Digitalisierung für Fitnessstudios: Prozesse und Software, die für Sie arbeiten</h1>
+          <p class="lead">Viele Fitnessstudios bezahlen bereits Software für Mitgliederverwaltung, Kursbuchung, Zutrittskontrolle oder Kommunikation – und nutzen nur einen Teil davon. Wir schauen uns an, wie Ihr Studio arbeitet, verbessern die Einrichtung Ihrer bestehenden Tools und helfen Ihnen, nur das auszuwählen und einzuführen, was wirklich fehlt. Wir verkaufen keine Software.</p>
+          <div class="gym-actions">
+            <a class="button primary" href="https://calendly.com/martinus-sk/nexlund" target="_blank" rel="noopener">Kostenloses Erstgespräch<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></a>
+            <a class="button secondary" href="#que-revisamos">Was wir prüfen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></a>
+          </div>
+        </div>
+        <aside class="gym-card"><span>Kostenloses Erstgespräch, 30 Minuten</span><span>Unabhängig von Anbietern</span><span>Auf Deutsch, Spanisch und Englisch</span></aside>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span></span>Was wir sehen</div>
+            <h2>Wo einem Fitnessstudio die Zeit verloren geht.</h2>
+          </div>
+          <p>Diese Punkte tauchen in Gesprächen mit Studioinhabern und Studioleitungen immer wieder auf. Keiner davon lässt sich mit einer weiteren App lösen.</p>
+        </div>
+        <div class="card-grid"><article class="info-card"><h3>Daten doppelt erfasst</h3><p>Ein neues Mitglied landet in der Software, in einer Tabelle und manchmal noch im Zahlungssystem. Jede Kopie kostet Zeit und ist eine Fehlerquelle.</p></article><article class="info-card"><h3>Bezahlte Funktionen, die niemand nutzt</h3><p>Onlinebuchung, wiederkehrende Zahlungen, automatische Erinnerungen, die Mitglieder-App: Oft ist das im Tarif schon enthalten, nur hat es niemand aktiviert.</p></article><article class="info-card"><h3>Anfragen auf allen Kanälen</h3><p>WhatsApp, Instagram, E-Mail und Empfangstresen. Ohne gemeinsamen Ort gehen Anfragen von Interessenten verloren, und niemand weiß, wer schon geantwortet hat.</p></article><article class="info-card"><h3>Tools, die nicht miteinander sprechen</h3><p>Zutritt, Kursplan, Zahlungen und Kommunikation laufen getrennt, und jemand aus dem Team überträgt die Daten von Hand.</p></article></div>
+      </section>
+      <section class="section" id="que-revisamos">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span></span>Die Analyse</div>
+            <h2>Was wir in Ihrem Studio prüfen.</h2>
+          </div>
+          <p>Wir sehen uns an, wie das Team arbeitet und was jedes Tool tatsächlich leistet. Am Ende haben Sie ein klares Bild: was funktioniert, was sich verbessern lässt und wo Sie anfangen.</p>
+        </div>
+        <div class="card-grid"><article class="info-card"><span class="num">01</span><h3>Die Tools, die Sie schon nutzen</h3><p>Mitgliederverwaltung, Buchung, Zutrittskontrolle, Kommunikation und Verkauf: was Sie haben, wer es nutzt und wofür.</p></article><article class="info-card"><span class="num">02</span><h3>Wie sie eingerichtet sind</h3><p>Viele Hürden im Alltag liegen nicht an der Software, sondern an ihrer Einrichtung. Dort steckt meist die schnellste Verbesserung.</p></article><article class="info-card"><span class="num">03</span><h3>Was Sie bezahlen und nicht nutzen</h3><p>Funktionen aus Ihren bestehenden Tarifen, die dem Team schon ab morgen Arbeit abnehmen könnten.</p></article><article class="info-card"><span class="num">04</span><h3>Was sich automatisieren lässt – und was fehlt</h3><p>Wo eine Automatisierung, ein Workflow oder KI wirklich Zeit spart. Und falls ein Tool fehlt: welches zu Ihrem Studio und Budget passt.</p></article></div>
+      </section>
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span></span>So arbeiten wir</div>
+            <h2>Vom ersten Gespräch zu einem Studio, das leichter läuft.</h2>
+          </div>
+        </div>
+        <div class="card-grid"><article class="info-card"><span class="num">01</span><h3>Kostenloses Erstgespräch, 30 Minuten</h3><p>Sie erzählen, wie Ihr Studio arbeitet und was Ihnen Zeit raubt. Kein Verkaufsgespräch.</p></article><article class="info-card"><span class="num">02</span><h3>Analyse von Prozessen und Tools</h3><p>Wir gehen den Alltag des Teams und die Tools gemeinsam durch. Sie erhalten ein klares Bild: was funktioniert, was sich verbessern lässt und wo Sie anfangen.</p></article><article class="info-card"><span class="num">03</span><h3>Anpassungen und Einführung</h3><p>Wir verbessern Einstellungen, verbinden Tools oder führen ein, was fehlt. Braucht es einen Spezialisten, holen wir ihn dazu und bleiben Ihr Ansprechpartner.</p></article><article class="info-card"><span class="num">04</span><h3>Schulung und Begleitung</h3><p>Dass das Team die Tools im Alltag nutzt, gehört zur Arbeit dazu. Wir bleiben in der Nähe, bis sich die Änderungen eingespielt haben.</p></article></div>
+        <p class="steps-note">Das Erstgespräch ist kostenlos. Jede weitere Phase hat einen eigenen Umfang und ein eigenes Angebot, die wir vor dem Start vereinbaren.</p>
+      </section>
+      <aside class="promo" data-until="2027-01-01">
+        <div><b>Nur im Dezember 2026</b><h2>Kostenlose Analyse für Fitnessstudios, mit FitLink</h2><p>Gemeinsam mit FitLink Global Solutions ist die Analyse für Fitnessstudios im Dezember 2026 kostenlos und unverbindlich.</p></div>
+        <a class="text-link" href="https://www.fitlinkglobal.com/de/nexlund-diagnose" target="_blank" rel="noopener">Zum Angebot bei FitLink<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></a>
+      </aside>
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span></span>Warum Nexlund</div>
+            <h2>Auf der Seite des Studios, nicht des Anbieters.</h2>
+          </div>
+        </div>
+        <div class="card-grid three"><article class="info-card"><h3>Unabhängig</h3><p>Wir verkaufen keine Software und vertreten keinen Anbieter. Wir empfehlen, was Ihrem Studio nützt – auch wenn das heißt, bei dem zu bleiben, was Sie schon haben.</p></article><article class="info-card"><h3>Wir kennen die Branche</h3><p>Martin Saldaño Krogslund, Gründer von Nexlund, ist auch geschäftsführender Gesellschafter von FitLink Global Solutions, das mit Fitnessstudios und Plattformen der Fitnessbranche arbeitet.</p></article><article class="info-card"><h3>Ohne Fachchinesisch</h3><p>Wir sprechen mit Inhabern und Studioleitungen, nicht mit IT-Abteilungen. Auf Deutsch, Spanisch oder Englisch, per Videocall aus Berlin.</p></article></div>
+        <a class="text-link" href="/ueber-mich/">Martin kennenlernen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></a>
+      </section>
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span></span>Häufige Fragen</div>
+            <h2>Was uns oft gefragt wird.</h2>
+          </div>
+        </div>
+        <div class="faq"><details><summary>Muss ich meine Software wechseln?</summary><p>Nicht unbedingt. Zuerst prüfen wir, was Ihre bestehenden Tools leisten: Oft liegt das Problem in der Einrichtung oder in ungenutzten Funktionen. Fehlt etwas, helfen wir bei einer fundierten Auswahl.</p></details><details><summary>Brauche ich technische Kenntnisse?</summary><p>Nein. Wir sprechen über Ihr Studio und seinen Alltag; das Technische übersetzen wir.</p></details><details><summary>Mit welcher Studiosoftware arbeiten Sie?</summary><p>Wir sind an keinen Anbieter gebunden. Wir prüfen die Software, die Sie nutzen, und ziehen bei Bedarf einen Spezialisten hinzu.</p></details><details><summary>Was kostet das?</summary><p>Das 30-minütige Erstgespräch ist kostenlos. Weitere Phasen bieten wir nach Umfang an, immer vor dem Start vereinbart.</p></details><details><summary>Arbeiten Sie nur in Berlin?</summary><p>Nein. Wir arbeiten remote und begleiten Studios in ganz Deutschland und in anderen Ländern.</p></details></div>
+      </section>
+
+      <section class="cta-section">
+        <div class="cta-orb"></div>
+        <div class="eyebrow"><span></span>Kontakt</div>
+        <h2>Schauen wir uns Ihr Studio gemeinsam an?</h2>
+        <p>Buchen Sie ein kostenloses 30-minütiges Gespräch. Wir hören zu, und Sie gehen mit Klarheit über den nächsten Schritt.</p>
+        <a class="button primary large" href="https://calendly.com/martinus-sk/nexlund" target="_blank" rel="noopener">Termin vereinbaren<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></a>
+      </section>
+
+      <footer>
+        <div class="footer-main">
+          <div>
+            <a class="brand" href="/" aria-label="Nexlund home"><img alt="Nexlund Solutions" src="/Images/Logo Nexlund.png"></a>
+            <p>Wir helfen kleinen und mittleren Unternehmen, die technologische Transformation zu meistern — praxisnah, freundlich und an Ihrer Seite.</p>
+          </div>
+          <div><b>Was wir tun</b><a href="/#services">KI &amp; Automatisierung</a><a href="/#services">Apps &amp; Softwarelösungen</a><a href="/#services">Tech-Roadmap &amp; Strategie</a><a href="/beratung-fitnessstudios/">Fitness &amp; Wellness Tech</a></div>
+          <div><b>Unternehmen</b><a href="/#how">Wie wir arbeiten</a><a href="/#contact">Kontakt</a><a href="/#contact">Termin buchen</a><a href="/ueber-mich/">Über uns</a></div>
+          <div><b>Rechtliches</b><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutzerklärung</a><a href="/cookies/">Cookies</a></div>
+        </div>
+        <div class="about-back"><a class="text-link" href="/">Zurück zur Startseite<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></a></div>
+        <a class="partner-badge" href="https://fitlinkglobal.com" target="_blank" rel="noopener"><span>Stolzer Partner von</span><img class="partner-logo" src="/assets/fitlink-wordmark.webp" alt="FitLink Global Solutions" width="667" height="64" loading="lazy" decoding="async"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></a>
+        <div class="footer-bottom"><span>© 2026 Nexlund Solutions · Berlin</span><span>Einige Bilder auf dieser Website wurden mit KI erstellt.</span><span>Technologie einfach gemacht.</span></div>
+      </footer>
+    </main>
+    <script>(function(){var b=document.querySelector('.menu-button'),n=document.querySelector('.mobile-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.classList.remove('open');b.setAttribute('aria-expanded','false');});});})();</script>
+    <script>(function(){var p=document.querySelector('.promo[data-until]');if(p&&new Date()>=new Date(p.getAttribute('data-until')))p.remove();})();</script>
+  </body>
+</html>
